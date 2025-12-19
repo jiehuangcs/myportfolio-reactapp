@@ -32,7 +32,83 @@
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
+}
+
+/* src/components/ProfileHeader.css */
+.profile-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-image {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.profile-name {
+  margin-top: 10px;
+  font-size: 2rem;
+  color: #333;
+}
+
+/* src/components/ProfileBio.css */
+.profile-bio {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* src/components/ProfileLinks.css */
+.profile-links h3 {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.profile-links ul {
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+}
+
+.profile-links li {
+  margin: 10px 0;
+}
+
+.profile-links a {
+  font-size: 1rem;
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.profile-links a:hover {
+  text-decoration: underline;
+}
+
+/* src/components/PersonalProfile.css */
+.profile-container {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* src/App.css */
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f0f0;
 }
