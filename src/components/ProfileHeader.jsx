@@ -1,5 +1,4 @@
 // src/components/ProfileHeader.js
-import React from "react";
 import "./ProfileHeader.css";
 
 function ProfileHeader({ imageSrc, name }) {

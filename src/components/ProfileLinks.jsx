@@ -1,5 +1,4 @@
 // src/components/ProfileLinks.js
-import React from "react";
 import "./ProfileLinks.css";
 
 function ProfileLinks({ links }) {
